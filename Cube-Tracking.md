@@ -1,0 +1,2 @@
+This is the wiki page for our cube tracking algorithm, utilizing data coming from a video feed that is processed by the [Limelight Vision Processor](http://docs.limelightvision.io/en/latest/).
+*********
